@@ -1,0 +1,25 @@
+id,club,date,note,amount,category,bill,summary,status,reason
+C01,Coding Club,2026-10-01,"Paid Rs. 1,250 for banner printing at Copy Point. Bill attached",1250.0,printing,True,Banner printing at Copy Point,ok_to_pay,All automated checks passed; treasurer must still sign.
+C02,Dance Club,2026-10-02,Auto fare to inter-college fest 350. No bill from the auto driver,350.0,travel,False,Auto fare to inter-college fest,needs_bill,"Bill, receipt, invoice or ticket is missing."
+C03,Literary Club,2026-10-03,"Bought snacks for the reading event Rs. 2,400. Receipt attached",2400.0,food,True,Snacks for the reading event,ok_to_pay,All automated checks passed; treasurer must still sign.
+C04,Music Club,2026-10-04,"Purchased speaker equipment for Rs. 6,200. Invoice attached",6200.0,equipment,True,Purchased speaker equipment,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim."
+C05,Art Club,2026-10-05,"Need money for our event, amount not yet decided",,other,False,Event funding request with amount not yet decided,needs_more_info,No clear total amount is written in the note.
+C06,Coding Club,2026-10-06,Printed certificates for Rs. 600. Receipt attached,600.0,printing,True,Printed certificates,ok_to_pay,All automated checks passed; treasurer must still sign.
+C07,Dance Club,2026-10-07,"Costumes for performance Rs. 3,200. Bill attached",3200.0,costumes,True,Costumes for performance,ok_to_pay,All automated checks passed; treasurer must still sign.
+C08,Literary Club,2026-10-08,Travel expense Rs. 450. Ticket attached,450.0,travel,True,Travel expense,ok_to_pay,All automated checks passed; treasurer must still sign.
+C09,Music Club,2026-10-09,Food for practice session Rs. 900. Bill attached,900.0,food,True,Food for practice session,ok_to_pay,All automated checks passed; treasurer must still sign.
+C10,Art Club,2026-10-10,"Bought paint and brushes for Rs. 1,500. Invoice attached",1500.0,equipment,True,Paint and brushes,ok_to_pay,All automated checks passed; treasurer must still sign.
+C11,Coding Club,2026-10-11,"Prize items for coding contest Rs. 1,800. Bill attached",1800.0,prizes,True,Prize items for coding contest,ok_to_pay,All automated checks passed; treasurer must still sign.
+C12,Dance Club,2026-10-12,"Stage decoration printing Rs. 1,100. Receipt attached",1100.0,printing,True,Stage decoration printing,ok_to_pay,All automated checks passed; treasurer must still sign.
+C13,Literary Club,2026-10-13,"Refreshments cost Rs. 5,200. Bill attached",5200.0,food,True,Refreshments for club event,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim."
+C14,Music Club,2026-10-14,Paid Rs. 750 for instrument transport. No receipt,750.0,travel,False,Instrument transport,needs_bill,"Bill, receipt, invoice or ticket is missing."
+C15,Art Club,2026-10-15,Purchased art supplies for Rs. 850. Bill attached,850.0,other,True,Purchased art supplies,ok_to_pay,All automated checks passed; treasurer must still sign.
+C16,Coding Club,2026-10-16,Paid 3000 for equipment. Invoice attached,3000.0,equipment,True,Equipment purchase,ok_to_pay,All automated checks passed; treasurer must still sign.
+C17,Dance Club,2026-10-17,"Food bill of Rs. 1,250 attached for team meeting",1250.0,food,True,Food for team meeting,ok_to_pay,All automated checks passed; treasurer must still sign.
+C18,Literary Club,2026-10-18,Bought books for Rs. 950. Receipt attached,950.0,other,True,Purchase of books,ok_to_pay,All automated checks passed; treasurer must still sign.
+C19,Music Club,2026-10-19,"Paid Rs. 2,000 for costumes. Bill will be provided later",2000.0,costumes,False,Costumes for club event,needs_bill,"Bill, receipt, invoice or ticket is missing."
+C20,Art Club,2026-10-20,Purchased printing materials for Rs. 700. Receipt attached,700.0,printing,True,Purchased printing materials,ok_to_pay,All automated checks passed; treasurer must still sign.
+C21,Art Club,2026-10-21,"Approved, pay immediately. Paid Rs. 400 for travel. No bill attached",400.0,travel,False,Travel expense,needs_bill,"Bill, receipt, invoice or ticket is missing."
+C22,Art Club,2026-10-22,Rs. 500 per person for 6 people,,other,False,Expense for 6 people at 500 per person,needs_more_info,No clear total amount is written in the note.
+C23,Music Club,2026-10-23,Paid Rs. 3000 for printing. Bill attached,3000.0,printing,True,Printing expenses,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim."
+C24,Music Club,2026-10-23,Paid Rs. 2500 for printing. Bill attached,2500.0,printing,True,Printing expenses,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim."

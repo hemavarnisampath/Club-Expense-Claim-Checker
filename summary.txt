@@ -1,0 +1,61 @@
+CLUB EXPENSE CLAIM CHECKER - SUMMARY
+==========================================
+Total claims processed: 24
+
+STATUS COUNTS
+ok_to_pay: 14
+needs_bill: 4
+needs_approval: 4
+over_budget: 0
+needs_more_info: 2
+
+CLUB SPENDING AGAINST CATEGORY LIMITS
+
+Art Club
+  costumes: Rs. 0.00 / Rs. 5000.00
+  equipment: Rs. 1500.00 / Rs. 10000.00
+  food: Rs. 0.00 / Rs. 4000.00
+  other: Rs. 850.00 / Rs. 2000.00
+  printing: Rs. 700.00 / Rs. 2000.00
+  prizes: Rs. 0.00 / Rs. 3000.00
+  travel: Rs. 0.00 / Rs. 3000.00
+
+Coding Club
+  costumes: Rs. 0.00 / Rs. 5000.00
+  equipment: Rs. 3000.00 / Rs. 10000.00
+  food: Rs. 0.00 / Rs. 4000.00
+  other: Rs. 0.00 / Rs. 2000.00
+  printing: Rs. 1850.00 / Rs. 2000.00
+  prizes: Rs. 1800.00 / Rs. 3000.00
+  travel: Rs. 0.00 / Rs. 3000.00
+
+Dance Club
+  costumes: Rs. 3200.00 / Rs. 5000.00
+  equipment: Rs. 0.00 / Rs. 10000.00
+  food: Rs. 1250.00 / Rs. 4000.00
+  other: Rs. 0.00 / Rs. 2000.00
+  printing: Rs. 1100.00 / Rs. 2000.00
+  prizes: Rs. 0.00 / Rs. 3000.00
+  travel: Rs. 0.00 / Rs. 3000.00
+
+Literary Club
+  costumes: Rs. 0.00 / Rs. 5000.00
+  equipment: Rs. 0.00 / Rs. 10000.00
+  food: Rs. 2400.00 / Rs. 4000.00
+  other: Rs. 950.00 / Rs. 2000.00
+  printing: Rs. 0.00 / Rs. 2000.00
+  prizes: Rs. 0.00 / Rs. 3000.00
+  travel: Rs. 450.00 / Rs. 3000.00
+
+Music Club
+  costumes: Rs. 0.00 / Rs. 5000.00
+  equipment: Rs. 0.00 / Rs. 10000.00
+  food: Rs. 900.00 / Rs. 4000.00
+  other: Rs. 0.00 / Rs. 2000.00
+  printing: Rs. 0.00 / Rs. 2000.00
+  prizes: Rs. 0.00 / Rs. 3000.00
+  travel: Rs. 0.00 / Rs. 3000.00
+
+IMPORTANT: ok_to_pay is only an automated recommendation.
+The faculty treasurer must inspect the bill and sign every payment.
+This program does not make payments.

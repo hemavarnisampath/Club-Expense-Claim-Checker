@@ -1,0 +1,15 @@
+id,club,date,amount,category,bill,summary,note
+C01,Coding Club,2026-10-01,1250.0,printing,True,Banner printing at Copy Point,"Paid Rs. 1,250 for banner printing at Copy Point. Bill attached"
+C03,Literary Club,2026-10-03,2400.0,food,True,Snacks for the reading event,"Bought snacks for the reading event Rs. 2,400. Receipt attached"
+C06,Coding Club,2026-10-06,600.0,printing,True,Printed certificates,Printed certificates for Rs. 600. Receipt attached
+C07,Dance Club,2026-10-07,3200.0,costumes,True,Costumes for performance,"Costumes for performance Rs. 3,200. Bill attached"
+C08,Literary Club,2026-10-08,450.0,travel,True,Travel expense,Travel expense Rs. 450. Ticket attached
+C09,Music Club,2026-10-09,900.0,food,True,Food for practice session,Food for practice session Rs. 900. Bill attached
+C10,Art Club,2026-10-10,1500.0,equipment,True,Paint and brushes,"Bought paint and brushes for Rs. 1,500. Invoice attached"
+C11,Coding Club,2026-10-11,1800.0,prizes,True,Prize items for coding contest,"Prize items for coding contest Rs. 1,800. Bill attached"
+C12,Dance Club,2026-10-12,1100.0,printing,True,Stage decoration printing,"Stage decoration printing Rs. 1,100. Receipt attached"
+C15,Art Club,2026-10-15,850.0,other,True,Purchased art supplies,Purchased art supplies for Rs. 850. Bill attached
+C16,Coding Club,2026-10-16,3000.0,equipment,True,Equipment purchase,Paid 3000 for equipment. Invoice attached
+C17,Dance Club,2026-10-17,1250.0,food,True,Food for team meeting,"Food bill of Rs. 1,250 attached for team meeting"
+C18,Literary Club,2026-10-18,950.0,other,True,Purchase of books,Bought books for Rs. 950. Receipt attached
+C20,Art Club,2026-10-20,700.0,printing,True,Purchased printing materials,Purchased printing materials for Rs. 700. Receipt attached

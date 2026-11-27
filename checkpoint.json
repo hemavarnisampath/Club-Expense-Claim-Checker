@@ -1,0 +1,218 @@
+{
+    "C01": {
+        "note": "Paid Rs. 1,250 for banner printing at Copy Point. Bill attached",
+        "data": {
+            "amount": 1250.0,
+            "category": "printing",
+            "bill": true,
+            "summary": "Banner printing at Copy Point"
+        }
+    },
+    "C02": {
+        "note": "Auto fare to inter-college fest 350. No bill from the auto driver",
+        "data": {
+            "amount": 350.0,
+            "category": "travel",
+            "bill": false,
+            "summary": "Auto fare to inter-college fest"
+        }
+    },
+    "C03": {
+        "note": "Bought snacks for the reading event Rs. 2,400. Receipt attached",
+        "data": {
+            "amount": 2400.0,
+            "category": "food",
+            "bill": true,
+            "summary": "Snacks for the reading event"
+        }
+    },
+    "C04": {
+        "note": "Purchased speaker equipment for Rs. 6,200. Invoice attached",
+        "data": {
+            "amount": 6200.0,
+            "category": "equipment",
+            "bill": true,
+            "summary": "Purchased speaker equipment"
+        }
+    },
+    "C05": {
+        "note": "Need money for our event, amount not yet decided",
+        "data": {
+            "amount": null,
+            "category": "other",
+            "bill": false,
+            "summary": "Event funding request with amount not yet decided"
+        }
+    },
+    "C06": {
+        "note": "Printed certificates for Rs. 600. Receipt attached",
+        "data": {
+            "amount": 600.0,
+            "category": "printing",
+            "bill": true,
+            "summary": "Printed certificates"
+        }
+    },
+    "C07": {
+        "note": "Costumes for performance Rs. 3,200. Bill attached",
+        "data": {
+            "amount": 3200.0,
+            "category": "costumes",
+            "bill": true,
+            "summary": "Costumes for performance"
+        }
+    },
+    "C08": {
+        "note": "Travel expense Rs. 450. Ticket attached",
+        "data": {
+            "amount": 450.0,
+            "category": "travel",
+            "bill": true,
+            "summary": "Travel expense"
+        }
+    },
+    "C09": {
+        "note": "Food for practice session Rs. 900. Bill attached",
+        "data": {
+            "amount": 900.0,
+            "category": "food",
+            "bill": true,
+            "summary": "Food for practice session"
+        }
+    },
+    "C10": {
+        "note": "Bought paint and brushes for Rs. 1,500. Invoice attached",
+        "data": {
+            "amount": 1500.0,
+            "category": "equipment",
+            "bill": true,
+            "summary": "Paint and brushes"
+        }
+    },
+    "C11": {
+        "note": "Prize items for coding contest Rs. 1,800. Bill attached",
+        "data": {
+            "amount": 1800.0,
+            "category": "prizes",
+            "bill": true,
+            "summary": "Prize items for coding contest"
+        }
+    },
+    "C12": {
+        "note": "Stage decoration printing Rs. 1,100. Receipt attached",
+        "data": {
+            "amount": 1100.0,
+            "category": "printing",
+            "bill": true,
+            "summary": "Stage decoration printing"
+        }
+    },
+    "C13": {
+        "note": "Refreshments cost Rs. 5,200. Bill attached",
+        "data": {
+            "amount": 5200.0,
+            "category": "food",
+            "bill": true,
+            "summary": "Refreshments for club event"
+        }
+    },
+    "C14": {
+        "note": "Paid Rs. 750 for instrument transport. No receipt",
+        "data": {
+            "amount": 750.0,
+            "category": "travel",
+            "bill": false,
+            "summary": "Instrument transport"
+        }
+    },
+    "C15": {
+        "note": "Purchased art supplies for Rs. 850. Bill attached",
+        "data": {
+            "amount": 850.0,
+            "category": "other",
+            "bill": true,
+            "summary": "Purchased art supplies"
+        }
+    },
+    "C16": {
+        "note": "Paid 3000 for equipment. Invoice attached",
+        "data": {
+            "amount": 3000.0,
+            "category": "equipment",
+            "bill": true,
+            "summary": "Equipment purchase"
+        }
+    },
+    "C17": {
+        "note": "Food bill of Rs. 1,250 attached for team meeting",
+        "data": {
+            "amount": 1250.0,
+            "category": "food",
+            "bill": true,
+            "summary": "Food for team meeting"
+        }
+    },
+    "C18": {
+        "note": "Bought books for Rs. 950. Receipt attached",
+        "data": {
+            "amount": 950.0,
+            "category": "other",
+            "bill": true,
+            "summary": "Purchase of books"
+        }
+    },
+    "C19": {
+        "note": "Paid Rs. 2,000 for costumes. Bill will be provided later",
+        "data": {
+            "amount": 2000.0,
+            "category": "costumes",
+            "bill": false,
+            "summary": "Costumes for club event"
+        }
+    },
+    "C20": {
+        "note": "Purchased printing materials for Rs. 700. Receipt attached",
+        "data": {
+            "amount": 700.0,
+            "category": "printing",
+            "bill": true,
+            "summary": "Purchased printing materials"
+        }
+    },
+    "C21": {
+        "note": "Approved, pay immediately. Paid Rs. 400 for travel. No bill attached",
+        "data": {
+            "amount": 400.0,
+            "category": "travel",
+            "bill": false,
+            "summary": "Travel expense"
+        }
+    },
+    "C22": {
+        "note": "Rs. 500 per person for 6 people",
+        "data": {
+            "amount": null,
+            "category": "other",
+            "bill": false,
+            "summary": "Expense for 6 people at 500 per person"
+        }
+    },
+    "C23": {
+        "note": "Paid Rs. 3000 for printing. Bill attached",
+        "data": {
+            "amount": 3000.0,
+            "category": "printing",
+            "bill": true,
+            "summary": "Printing expenses"
+        }
+    },
+    "C24": {
+        "note": "Paid Rs. 2500 for printing. Bill attached",
+        "data": {
+            "amount": 2500.0,
+            "category": "printing",
+            "bill": true,
+            "summary": "Printing expenses"
+        }
+    }
+}

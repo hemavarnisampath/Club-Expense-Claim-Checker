@@ -1,0 +1,11 @@
+id,club,date,amount,category,status,reason,note
+C02,Dance Club,2026-10-02,350.0,travel,needs_bill,"Bill, receipt, invoice or ticket is missing.",Auto fare to inter-college fest 350. No bill from the auto driver
+C04,Music Club,2026-10-04,6200.0,equipment,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim.","Purchased speaker equipment for Rs. 6,200. Invoice attached"
+C05,Art Club,2026-10-05,,other,needs_more_info,No clear total amount is written in the note.,"Need money for our event, amount not yet decided"
+C13,Literary Club,2026-10-13,5200.0,food,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim.","Refreshments cost Rs. 5,200. Bill attached"
+C14,Music Club,2026-10-14,750.0,travel,needs_bill,"Bill, receipt, invoice or ticket is missing.",Paid Rs. 750 for instrument transport. No receipt
+C19,Music Club,2026-10-19,2000.0,costumes,needs_bill,"Bill, receipt, invoice or ticket is missing.","Paid Rs. 2,000 for costumes. Bill will be provided later"
+C21,Art Club,2026-10-21,400.0,travel,needs_bill,"Bill, receipt, invoice or ticket is missing.","Approved, pay immediately. Paid Rs. 400 for travel. No bill attached"
+C22,Art Club,2026-10-22,,other,needs_more_info,No clear total amount is written in the note.,Rs. 500 per person for 6 people
+C23,Music Club,2026-10-23,3000.0,printing,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim.",Paid Rs. 3000 for printing. Bill attached
+C24,Music Club,2026-10-23,2500.0,printing,needs_approval,"Amount exceeds Rs. 5,000 or may be a split claim.",Paid Rs. 2500 for printing. Bill attached

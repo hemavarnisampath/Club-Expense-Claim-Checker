@@ -1,0 +1,27 @@
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# API keys and environment variables
+.env
+
+# Checkpoint files
+checkpoint.json
+checkpoint.tmp
+
+# Run logs (if any)
+run_logs/
+
+# Generated output reports
+payable.csv
+review.csv
+results.csv
+summary.txt
+
+# Temporary files
+*.tmp
