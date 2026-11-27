@@ -14,7 +14,6 @@ This tool does not approve or pay claims. `ok_to_pay` means only that the automa
 - Python 3.10 or newer
 - VS Code
 
-**Note:** The current version works offline. It does not require a Gemini API key or internet connection.
 
 ## Project Files
 
